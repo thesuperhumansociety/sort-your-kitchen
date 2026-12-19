@@ -30,11 +30,6 @@
   ],
   "redirects": [
     {
-      "source": "/how-it-works",
-      "destination": "/",
-      "permanent": false
-    },
-    {
       "source": "/services",
       "destination": "/#offerings",
       "permanent": false
